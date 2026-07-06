@@ -1,0 +1,5 @@
+- [x] Inspect backend/server.js, backend/Routes/ticketRoutes.js, backend/models/Tickets.js, frontend TicketForm/TicketList for runtime/compile errors
+- [x] Propose minimal fix plan (no major refactors) to address backend import, route handler typo, schema field typos, and frontend JSX/axios endpoint mismatch
+- [x] After approval, apply small edits to the affected files
+- [ ] Run backend and frontend build/lint/test to confirm errors are resolved
+- [x] Prepare project for Git (added .gitignore)
